@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chandra Harshitha | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about">
+    <h1>Hi, I'm Chandra Harshitha 👋</h1>
+    <p>I'm a passionate developer learning Web Development and building projects.</p>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects 💻</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <img src="images/project1.png" alt="Project 1">
+        <h3>Project 1</h3>
+        <p>Short description.</p>
+        <a href="https://github.com/yourusername/project1" target="_blank">View on GitHub</a>
+      </div>
+      <!-- Add more project cards -->
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me 📬</h2>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
